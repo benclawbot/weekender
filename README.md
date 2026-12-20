@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/weekender-banner.svg" alt="Weekender" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="Weekender" width="100%" />
 </p>
 
 # Weekender
